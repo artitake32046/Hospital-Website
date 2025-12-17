@@ -1,0 +1,175 @@
+    /* Top Bar */
+    .top-nav {
+      font-size: 0.9rem;
+      padding: 0.3rem 0;
+    }
+    .top-nav .info-item {
+      display: flex;
+      align-items: center;
+      margin-right: 20px;
+    }
+    .top-nav .info-item i {
+      margin-right: 5px;
+      color: #fff;
+    }
+    .top-nav .info-item a {
+      color: #fff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .top-nav .info-item a:hover {
+      color: #ffc107;
+      text-decoration: underline;
+    }
+/* Navbar link hover effect */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #007bff; /* Change link color on hover */
+}
+
+.navbar-nav .nav-link::after {
+  content: '';
+  display: block;
+  width: 0%;
+  height: 2px;
+  background: #007bff; /* underline color */
+  transition: width 0.3s;
+  margin-top: 3px;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%; /* underline expands on hover */
+}
+  
+
+
+    /* Navbar */
+    .navbar-brand img {
+      height: 50px;
+    }
+    .btn-call {
+      transition: 0.3s;
+    }
+    .btn-call:hover {
+      background-color: #0056b3;
+    }
+
+    /* Hero Image */
+    .single-image-section img {
+      width: 100%;
+      height: 750px auto;
+      object-fit: cover;
+    }
+
+    /* About Section */
+    .about-title {
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .about-subtitle {
+      color: #007bff;
+      margin-bottom: 15px;
+    }
+    .about-list li {
+      margin-bottom: 10px;
+      list-style: none;
+    }
+    .about-list li::before {
+      content: "✔";
+      color: #007bff;
+      margin-right: 8px;
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 991px) {
+      .btn-call {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+      }
+    }
+    @media (max-width: 575px) {
+      .top-nav .info-item {
+        margin-bottom: 5px;
+      }
+    }
+
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25D366;
+  color: white;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  z-index: 999;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  text-decoration: none;
+}
+
+.whatsapp-float:hover {
+  background-color: #1ebe5d;
+}
+
+
+
+
+.fixed-img {
+  width: 100%;
+  max-height: 450px;     /* Image shows properly */
+  /* object-fit: cover;     No stretch, clean crop */
+  border-radius: 12px;
+  display: block;
+}
+
+
+    /* card styles */
+    .card {
+  overflow: hidden;
+}
+
+/* Smooth zoom animation */
+.card .card-img-top {
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Zoom effect on hover */
+.card:hover .card-img-top {
+  transform: scale(1.1);
+}
+
+
+ 
+    
+.gallery-card img {
+  border-radius: 15px; /* Rounded corners */
+  transition: transform 0.3s ease; /* Smooth zoom effect */
+}
+
+.gallery-card img:hover {
+  transform: scale(1.1); /* Zoom in on hover */
+}
+
+
+
+#contact .form-control {
+  border-radius: 10px;
+}
+
+#contact .btn {
+  border-radius: 10px;
+}
+
+#contact .shadow {
+  border-radius: 15px;
+}
